@@ -1,0 +1,30 @@
+/* Page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Class selector - sirf recipe-card ko style karega */
+.recipe-card {
+    width: 320px;
+    margin: auto;
+    background-color: white;
+    border: 2px solid #ff6b35;
+    border-radius: 10px;
+
+    /* Yeh important hai (assignment requirement) */
+    padding: 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.recipe-card h2 {
+    color: #ff6b35;
+}
+
+.recipe-card p {
+    color: #333;
+    line-height: 1.5;
+}
